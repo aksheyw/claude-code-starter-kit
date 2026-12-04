@@ -54,8 +54,8 @@ Example:
 
 ## Where things live
 
-- Current state and what is in progress: `.claude/wiki/_hot.md`
-- Session by session record: `.claude/wiki/_log.md`
+- Current state and what is in progress: `wiki/_hot.md`
+- Session by session record: `wiki/_log.md`
 - Lessons from corrections I have given you: `lessons/index.md`, once `/learn` has created it. Until
   the first time I run `/learn`, that file does not exist yet and that is normal.
 - [Add your own pointers here as the project grows.]

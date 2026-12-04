@@ -74,6 +74,8 @@ If Claude says Node.js is missing, go to [nodejs.org](https://nodejs.org), downl
 
 Then start a new conversation and type `/cb-` to see if the commands appear.
 
+If they do, ask Claude to finish the switch, in this order. First, check that the installed `cb-init` command keeps the wiki in `wiki/`; an older copy still uses `.claude/wiki/`, so update it before going on. Then run `/cb-init` in this project: it uses the same `wiki/` folder as your two notebook files and adds the files it needs beside them. It also adds its own end-of-session routine to `CLAUDE.md`. Ask Claude to show you that block and the notebook block from Step 9 side by side, and keep one of them, so "save and sync" runs one routine, not two.
+
 > **The `--global` flag is not in that repo's README, checked 2026-08-01.** Without it the skill installs into whichever folder happens to be current, so next month's project silently will not have it.
 >
 > **If `/cb-` shows nothing, stop and do not debug it.** Keep using your two files. They give you most of the value, and a working habit beats a broken tool.

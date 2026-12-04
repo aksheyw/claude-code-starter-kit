@@ -15,8 +15,8 @@ _research/
 # The author's session notes and project wiki. They describe work in progress, not
 # the kit, so they stay out of the published files.
 #
-# Root-anchored on purpose: the `.claude/wiki/` that START-HERE and the templates
-# tell a READER to create lives in THEIR project, and must keep working.
+# Root-anchored on purpose: a READER's own project may hold a `.claude/` folder
+# (and, before the notebook moved to `wiki/`, a `.claude/wiki/`). This line only hides ours.
 /HANDOFF.md
 /.claude/
 
