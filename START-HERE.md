@@ -138,7 +138,7 @@ Look in all of these and tell me plainly what is there, or that it is empty:
 - `~/.claude/rules/` and `~/.claude/commands/`
 - `~/.claude/skills/` (report just the names and roughly how many, but read enough of any `SKILL.md` that looks related to tell me what it actually does; a skill of mine with an unrelated name can still cover the same ground)
 - `CLAUDE.md` in my project folder
-- `wiki/` at the top of my project folder
+- `wiki/` at the top of my project folder, and `.claude/wiki/` (the old place for the same notebook)
 
 Then read `starter-kit/reference/what-this-adds.md`, which is the catalogue of everything this kit can install and what each thing is for. Compare the two and give me **three lists**:
 
@@ -255,7 +255,7 @@ This step matters more than the seven before it. If I do not see something usefu
 **Step 9. Set up the notebook that survives between conversations.**
 Every new conversation starts knowing nothing about the last one. Fix that now, before it costs me a Monday morning.
 
-Create `wiki/` at the top of my project folder if it is not already there. Keep the notebook there, never under `.claude/`. If `wiki/` does not exist but `.claude/wiki/` does, the notebook is in its old place: tell me, offer to move it with `mv .claude/wiki wiki` and to change every `.claude/wiki/` in my `CLAUDE.md` to `wiki/`, and do nothing until I say yes. Then handle `_hot.md` and `_log.md` **one at a time and independently**, because the folder may already exist for reasons that have nothing to do with either file, and I might have one of the two and not the other.
+Create `wiki/` at the top of my project folder if it is not already there. Keep the notebook there, never under `.claude/`. If `wiki/` does not exist but `.claude/wiki/` does, the notebook is in its old place. Show me one move plan and do nothing until I say yes. The plan lists: the files in `.claude/wiki/` that git ignores today (`git check-ignore`) and the ignore lines `wiki/` needs before the move so they stay out of git; links in those pages that start with `../` and need one fewer `../` after the move; and every `.claude/wiki/` in my `CLAUDE.md` that changes to `wiki/`. After my yes, add the ignore lines first, then move it with `mv .claude/wiki wiki`, fix the links and the `CLAUDE.md` lines, show me `git status`, and record the move and every changed line in the manifest. **If both `wiki/` and `.claude/wiki/` exist and the old one holds any page, stop: tell me what is in each and create nothing until I say which one to keep.** Then handle `_hot.md` and `_log.md` **one at a time and independently**, because the folder may already exist for reasons that have nothing to do with either file, and I might have one of the two and not the other.
 
 For each of the two, in turn: **if it is not there, copy it in from `starter-kit/templates/` and use Branch A. If it is already there, it is mine, so use Branch B.** Tell me which branch you used for which file.
 
